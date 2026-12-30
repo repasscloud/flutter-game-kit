@@ -1,0 +1,22 @@
+name: fgk_workspace
+publish_to: none
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+workspace:
+  - packages/rpc_game_core
+  - packages/rpc_game_ui
+  - packages/rpc_game_audio
+  - packages/rpc_game_haptics
+  - packages/rpc_game_themes
+  - packages/rpc_game_storage
+  - packages/rpc_game_achievements
+  - packages/rpc_game_challenges
+  - packages/rpc_game_leaderboards
+  - packages/rpc_game_ads
+  - packages/rpc_game_purchases
+  - packages/rpc_game_entitlements
+  - packages/rpc_game_localisation
+  - packages/rpc_game_analytics
+  - packages/rpc_game_promotion
+  - packages/rpc_game_kit
+  - tools/game_cli

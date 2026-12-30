@@ -1,0 +1,466 @@
+{
+  "milestones": [
+    {
+      "title": "0.1 · Workspace and public API",
+      "description": "A minimal offline Flutter app boots with no vendor SDKs."
+    },
+    {
+      "title": "0.2 · Player experience",
+      "description": "A localised, accessible shell runs on small iOS and Android screens."
+    },
+    {
+      "title": "0.3 · Progression and replay",
+      "description": "Daily play and progression survive offline restarts."
+    },
+    {
+      "title": "0.4 · Purchases and offline access",
+      "description": "Verified buyers can cold-start in airplane mode."
+    },
+    {
+      "title": "0.5 · FGK executable and templates",
+      "description": "A fresh machine can generate a playable game without a source checkout."
+    },
+    {
+      "title": "0.6 · Portfolio and reference games",
+      "description": "Two different game loops consume the same kit without forks."
+    },
+    {
+      "title": "1.0 · Public distribution and release assurance",
+      "description": "Published packages and binaries pass clean-room consumer tests."
+    },
+    {
+      "title": "1.x · Optional platform expansion",
+      "description": "Document feasibility before enabling additional targets."
+    }
+  ],
+  "labels": [
+    [
+      "area:core",
+      "146C94",
+      "FGK core implementation and tests"
+    ],
+    [
+      "area:quality",
+      "146C94",
+      "FGK quality implementation and tests"
+    ],
+    [
+      "area:storage",
+      "146C94",
+      "FGK storage implementation and tests"
+    ],
+    [
+      "area:ui",
+      "146C94",
+      "FGK ui implementation and tests"
+    ],
+    [
+      "area:audio",
+      "146C94",
+      "FGK audio implementation and tests"
+    ],
+    [
+      "area:progress",
+      "146C94",
+      "FGK progress implementation and tests"
+    ],
+    [
+      "area:commerce",
+      "146C94",
+      "FGK commerce implementation and tests"
+    ],
+    [
+      "area:ads",
+      "146C94",
+      "FGK ads implementation and tests"
+    ],
+    [
+      "area:privacy",
+      "146C94",
+      "FGK privacy implementation and tests"
+    ],
+    [
+      "area:cli",
+      "146C94",
+      "FGK cli implementation and tests"
+    ],
+    [
+      "area:release",
+      "146C94",
+      "FGK release implementation and tests"
+    ],
+    [
+      "area:portfolio",
+      "146C94",
+      "FGK portfolio implementation and tests"
+    ],
+    [
+      "area:examples",
+      "146C94",
+      "FGK examples implementation and tests"
+    ],
+    [
+      "type:feature",
+      "1E874B",
+      "New functionality"
+    ],
+    [
+      "type:engineering",
+      "7355AB",
+      "Infrastructure and assurance"
+    ],
+    [
+      "priority:foundation",
+      "C94F27",
+      "Required before dependent modules"
+    ]
+  ],
+  "issues": [
+    {
+      "number": 1,
+      "id": "FGK-001",
+      "milestone": 0,
+      "labels": [
+        "area:core",
+        "type:feature",
+        "priority:foundation"
+      ]
+    },
+    {
+      "number": 2,
+      "id": "FGK-002",
+      "milestone": 0,
+      "labels": [
+        "area:core",
+        "type:feature",
+        "priority:foundation"
+      ]
+    },
+    {
+      "number": 3,
+      "id": "FGK-003",
+      "milestone": 0,
+      "labels": [
+        "area:quality",
+        "type:engineering",
+        "priority:foundation"
+      ]
+    },
+    {
+      "number": 4,
+      "id": "FGK-004",
+      "milestone": 0,
+      "labels": [
+        "area:storage",
+        "type:feature",
+        "priority:foundation"
+      ]
+    },
+    {
+      "number": 5,
+      "id": "FGK-005",
+      "milestone": 1,
+      "labels": [
+        "area:ui",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 6,
+      "id": "FGK-006",
+      "milestone": 1,
+      "labels": [
+        "area:ui",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 7,
+      "id": "FGK-007",
+      "milestone": 1,
+      "labels": [
+        "area:ui",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 8,
+      "id": "FGK-008",
+      "milestone": 1,
+      "labels": [
+        "area:audio",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 9,
+      "id": "FGK-009",
+      "milestone": 2,
+      "labels": [
+        "area:progress",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 10,
+      "id": "FGK-010",
+      "milestone": 2,
+      "labels": [
+        "area:progress",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "FGK-011",
+      "milestone": 2,
+      "labels": [
+        "area:progress",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 12,
+      "id": "FGK-012",
+      "milestone": 2,
+      "labels": [
+        "area:progress",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 13,
+      "id": "FGK-013",
+      "milestone": 3,
+      "labels": [
+        "area:commerce",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 14,
+      "id": "FGK-014",
+      "milestone": 3,
+      "labels": [
+        "area:commerce",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 15,
+      "id": "FGK-015",
+      "milestone": 3,
+      "labels": [
+        "area:commerce",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 16,
+      "id": "FGK-016",
+      "milestone": 3,
+      "labels": [
+        "area:commerce",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "FGK-017",
+      "milestone": 3,
+      "labels": [
+        "area:ads",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 18,
+      "id": "FGK-018",
+      "milestone": 3,
+      "labels": [
+        "area:privacy",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 19,
+      "id": "FGK-019",
+      "milestone": 4,
+      "labels": [
+        "area:cli",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 20,
+      "id": "FGK-020",
+      "milestone": 4,
+      "labels": [
+        "area:cli",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 21,
+      "id": "FGK-021",
+      "milestone": 4,
+      "labels": [
+        "area:cli",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "FGK-022",
+      "milestone": 4,
+      "labels": [
+        "area:cli",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "FGK-023",
+      "milestone": 4,
+      "labels": [
+        "area:release",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 24,
+      "id": "FGK-024",
+      "milestone": 5,
+      "labels": [
+        "area:portfolio",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 25,
+      "id": "FGK-025",
+      "milestone": 5,
+      "labels": [
+        "area:examples",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 26,
+      "id": "FGK-026",
+      "milestone": 5,
+      "labels": [
+        "area:examples",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "FGK-027",
+      "milestone": 5,
+      "labels": [
+        "area:examples",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 28,
+      "id": "FGK-028",
+      "milestone": 6,
+      "labels": [
+        "area:release",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 29,
+      "id": "FGK-029",
+      "milestone": 6,
+      "labels": [
+        "area:release",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 30,
+      "id": "FGK-030",
+      "milestone": 6,
+      "labels": [
+        "area:quality",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 31,
+      "id": "FGK-031",
+      "milestone": 6,
+      "labels": [
+        "area:release",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 32,
+      "id": "FGK-032",
+      "milestone": 7,
+      "labels": [
+        "area:core",
+        "type:feature"
+      ]
+    },
+    {
+      "number": 33,
+      "id": "FGK-033",
+      "milestone": 0,
+      "labels": [
+        "area:core",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 34,
+      "id": "FGK-034",
+      "milestone": 4,
+      "labels": [
+        "area:cli",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 35,
+      "id": "FGK-035",
+      "milestone": 6,
+      "labels": [
+        "area:quality",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 36,
+      "id": "FGK-036",
+      "milestone": 2,
+      "labels": [
+        "area:storage",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 37,
+      "id": "FGK-037",
+      "milestone": 5,
+      "labels": [
+        "area:portfolio",
+        "type:engineering"
+      ]
+    },
+    {
+      "number": 38,
+      "id": "FGK-038",
+      "milestone": 4,
+      "labels": [
+        "area:quality",
+        "type:engineering"
+      ]
+    }
+  ]
+}

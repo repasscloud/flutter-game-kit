@@ -1,0 +1,135 @@
+{
+  "groups": {
+    "presentation": [
+      "shell",
+      "themes",
+      "haptics",
+      "audio",
+      "flame",
+      "accessibility"
+    ],
+    "play": [
+      "saves",
+      "preferences",
+      "hints",
+      "undo",
+      "statistics",
+      "achievements",
+      "daily",
+      "weekly",
+      "monthly",
+      "streaks",
+      "share",
+      "ratings"
+    ],
+    "platform": [
+      "game-center",
+      "play-games",
+      "leaderboards"
+    ],
+    "commercial": [
+      "ads",
+      "rewarded",
+      "interstitials",
+      "purchases",
+      "offline-upgrade",
+      "cosmetics",
+      "unlimited-hints",
+      "complete-edition",
+      "level-packs",
+      "verification"
+    ],
+    "portfolio": [
+      "promotion",
+      "remote-config",
+      "assets",
+      "analytics"
+    ]
+  },
+  "requires": {
+    "daily": [
+      "saves"
+    ],
+    "weekly": [
+      "saves"
+    ],
+    "monthly": [
+      "saves"
+    ],
+    "statistics": [
+      "saves"
+    ],
+    "achievements": [
+      "statistics"
+    ],
+    "streaks": [
+      "daily"
+    ],
+    "rewarded": [
+      "ads"
+    ],
+    "interstitials": [
+      "ads"
+    ],
+    "offline-upgrade": [
+      "purchases"
+    ],
+    "cosmetics": [
+      "themes",
+      "purchases"
+    ],
+    "unlimited-hints": [
+      "hints",
+      "purchases"
+    ],
+    "complete-edition": [
+      "offline-upgrade",
+      "cosmetics",
+      "unlimited-hints"
+    ],
+    "level-packs": [
+      "purchases"
+    ],
+    "verification": [
+      "purchases"
+    ],
+    "leaderboards": [
+      "statistics"
+    ]
+  },
+  "presets": {
+    "minimal": [],
+    "offline": [
+      "shell",
+      "themes",
+      "preferences",
+      "audio",
+      "haptics",
+      "saves",
+      "statistics",
+      "daily",
+      "achievements"
+    ],
+    "portfolio": [
+      "shell",
+      "themes",
+      "preferences",
+      "audio",
+      "haptics",
+      "daily",
+      "weekly",
+      "monthly",
+      "streaks",
+      "achievements",
+      "share",
+      "ratings",
+      "rewarded",
+      "interstitials",
+      "complete-edition",
+      "promotion",
+      "game-center",
+      "play-games",
+      "leaderboards"
+    ]
+  }
+}
